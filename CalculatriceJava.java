@@ -1,7 +1,7 @@
 package calculatricejava;
 import java.util.Scanner;
 public class CalculatriceJava {
-public static void main(String[] args) {
+[200~public static void main(String[] args) {
     // Etape 1
     Scanner scanner = new Scanner(System.in);
 
@@ -22,13 +22,13 @@ public static void main(String[] args) {
     // Etape 3 : Multiplication
     double multiplication = nombre1 * nombre2;
     System.out.println("Multiplication : " + multiplication);
-  // Etape 4 : Division
-  if (nombre2 != 0) {
-            double division = nombre1 / nombre2;
-            System.out.println("Division : " + division);
-        } else {
-            System.out.println("Division impossible : division par zéro !");
-        }
-scanner.close();
+    // Etape 4 : la Rcaine Carrée
+    if (nombre1 >= 0) {
+        double racine = Math.sqrt(nombre1);
+        System.out.println("Racine carrée du premier nombre : " + racine);
+    } else {
+        System.out.println("Impossible de calculer la racine carrée d'un nombre négatif !");
+    }
+  scanner.close();
 }
 }
