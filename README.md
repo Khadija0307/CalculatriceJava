@@ -1,20 +1,28 @@
+
 # CalculatriceJava
 
-## Contexte du Projet
+## Contexte du projet
 Création du code d'une calculatrice développé en Java dans le cadre d'un TP sur Git et GitHub. L'objectif est de faire évoluer le programme par étapes tout en conservant un historique des différentes modifications.
-## Objectifs
-1) Concevoir une calculatrice simple et fonctionnelle permettant des calculs simples.
-2) Mettre en place un suivi rigoureux des versions via Git et GitHub.
-3) Documenter L'avancement du projet dans le fichier README.
 
-## Fonctionnaltés réalisées
-Saisie de deux nombres décimaux (`double`) via la console.
-- Addition des deux nombres.
-- Soustraction des deux nombres.
-- Multiplication des deux nombres.
-- Division avec vérification pour éviter la division par zéro.Calcul de la racine carrée du premier nombre avec contrôle des valeurs négatives.
+## Objectifs
+- Concevoir une calculatrice fonctionnelle en Java.
+- Assurer le suivi de version avec Git et GitHub.
+- Gérer Des cas particuliers (division par zéro, racine carrée d'un nombre négatif).
+- Documenter le projet et son utilisation dans le README.
+
+## Fonctionnalités réalisées
+- Saisie de deux nombres décimaux via la console.
+- Addition, soustraction et multiplication.
+- Division avec vérification de la division par zéro.
+- Racine carrée du premier nombre en faisant attention qu'il ne soit pas négatif.
 
 ## Technologies utilisées
-- langage JAVASCRIPT
-- GIT & GITHUB
-- IA (lorsque des problèmes survenaient dans mon code ou quand la compréhension des étapes d'enregistrement des versions étaient compliquée).
+- JavaScript
+- Git Bash (Windows)
+- GitHub
+- IA (pour aider quand il y avait des difficultées de compréhension du terminal de Git Bash).
+
+## Ouvrir et exécuter le projet
+1. Cloner le dépôt : git clone [https://github.com/Khadija0307/CalculatriceJava.git](https://github.com/Khadija0307/CalculatriceJava.git)
+2. Ouvrir le dossier CalculatriceJava dans NetBeans.
+3. Compiler et lancer CalculatriceJava.java 
