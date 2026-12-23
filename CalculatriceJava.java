@@ -1,7 +1,6 @@
-package calculatricejava;
 import java.util.Scanner;
 public class CalculatriceJava {
-[200~public static void main(String[] args) {
+public static void main(String[] args) {
         // Etape 1
         Scanner scanner = new Scanner(System.in);
 
@@ -15,6 +14,10 @@ public class CalculatriceJava {
         // Addition
         double addition = nombre1 + nombre2;
         System.out.println("Addition : " + addition);
+      // Etape 2
+      // Soustraction
+      double soustraction = nombre1 - nombre2;
+        System.out.println("Soustraction : " + soustraction);
 
         scanner.close();
     }
