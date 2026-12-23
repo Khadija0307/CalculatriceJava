@@ -1,3 +1,4 @@
+package calculatricejava;
 import java.util.Scanner;
 public class CalculatriceJava {
 public static void main(String[] args) {
@@ -18,7 +19,9 @@ public static void main(String[] args) {
       // Soustraction
       double soustraction = nombre1 - nombre2;
         System.out.println("Soustraction : " + soustraction);
-
-        scanner.close();
-    }
+      // Etape 3 : Multiplication
+      double multiplication = nombre1 * nombre2;
+        System.out.println("Multiplication : " + multiplication);
+      scanner.close();
+}
 }
